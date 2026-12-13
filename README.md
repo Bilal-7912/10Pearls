@@ -1,25 +1,34 @@
-# Online Book Store - QA Requirement Analysis
+# QA Portfolio - Online Book Store & Bug Reporting
 
 **Author:** Bilal Shabbir
 
-## Primary Submission
+This repository contains the complete deliverables for QA Assignments 1, 2, and 3.
+
+---
+
+## Assignment 1: Online Book Store - QA Requirement Analysis
 - **Word Deliverable:** [docs/Online_BookStore_Requirement_Analysis.docx](docs/Online_BookStore_Requirement_Analysis.docx)
+- **Coverage (S1-S6):** Business goal & personas (`S1`), functional requirements `FR-01` to `FR-09` (`S2`), non-functional requirements `NFR-01` to `NFR-05` (`S3`), user stories `US-01` to `US-08` (`S4`), 21 BDD Gherkin scenarios (`S5`), and Sprint 1/2 planning & Definition of Done (`S6`).
+- **BDD Feature Specifications (`features/`):** Standalone Gherkin `.feature` specifications mirroring `S5` (ready for step-definition binding once the target application is implemented):
+  - [features/authentication.feature](features/authentication.feature) (`FR-01`, `FR-02`)
+  - [features/catalog_search.feature](features/catalog_search.feature) (`FR-03`, `FR-04`, `FR-05`)
+  - [features/cart_checkout.feature](features/cart_checkout.feature) (`FR-06`, `FR-07`, `FR-08`)
+  - [features/account_management.feature](features/account_management.feature) (`FR-08`, `FR-09`)
+  - [features/non_functional_checks.feature](features/non_functional_checks.feature) (`NFR-01` to `NFR-05`)
 
-## Requirement Coverage (S1-S6)
-| Section | Deliverable Coverage | Where Covered |
-| :--- | :--- | :--- |
-| **S1** | Business goal, user personas, and 5 core workflows | Word document (`S1`) |
-| **S2** | Functional Requirements (`FR-01` to `FR-09`, MoSCoW priorities) | Word document (`S2`) + `features/*.feature` |
-| **S3** | Non-Functional Requirements (`NFR-01` to `NFR-05`, metrics & validation) | Word document (`S3`) + `features/non_functional_checks.feature` |
-| **S4** | Agile User Stories (`US-01` to `US-08`) mapped to FRs & story points | Word document (`S4`) |
-| **S5** | 21 Gherkin Acceptance Criteria scenarios (happy paths, negative cases, NFR checks) | Word document (`S5`) + `features/*.feature` |
-| **S6** | Product backlog (`BL-01` to `BL-10`), Sprint 1 & Sprint 2 plans, Definition of Done | Word document (`S6`) |
+---
 
-## Feature Files (`features/`)
-The `.feature` files provide BDD acceptance specifications mirroring Section S5 of the Word document (covering `FR-01` to `FR-09` and `NFR-01` to `NFR-05`). Because this repository covers the QA requirement analysis phase without an application codebase under test, these files serve as executable-ready Gherkin specifications to be bound to step definitions (e.g., Cucumber, Behave, or Playwright-BDD) and CI once the target web application is implemented.
+## Assignment 2: Test Plan, Test Cases (Testworthy) & Execution Report
+- **High-Level Test Plan (.docx):** [assignment-2/Online_BookStore_Test_Plan.docx](assignment-2/Online_BookStore_Test_Plan.docx) - Covers Introduction, In/Out of Scope, Testing Objectives, Test Environment, Testing Types, Entry/Exit Criteria, Risks & Assumptions, and Test Deliverables.
+- **Testworthy Test Cases Export (.csv):** [assignment-2/Online_BookStore_Test_Cases_Testworthy.csv](assignment-2/Online_BookStore_Test_Cases_Testworthy.csv) - 30 test cases (`TC-001` to `TC-030`) organized across 5 suites (`Authentication & Account Management`, `Catalog & Search`, `Shopping Cart`, `Checkout & Order Fulfillment`, `Non-Functional & Security`), classified as `Smoke`, `Regression`, `Negative`, and `Automation Candidate`, with `Pass` (24), `Fail` (4), and `Blocked` (2) execution outcomes.
+- **Test Execution Report:** [assignment-2/Online_BookStore_Test_Execution_Report.pdf](assignment-2/Online_BookStore_Test_Execution_Report.pdf) | [assignment-2/Online_BookStore_Test_Execution_Report.docx](assignment-2/Online_BookStore_Test_Execution_Report.docx) - Executive summary, charts, suite breakdown (`80.0%` pass rate), failed/blocked details, and release readiness recommendation.
 
-- `features/authentication.feature` - Registration, valid/invalid login, 5-attempt lockout, password reset (`FR-01`, `FR-02`)
-- `features/catalog_search.feature` - Category browsing/sorting/pagination, title search, no-results handling, book details (`FR-03`, `FR-04`, `FR-05`)
-- `features/cart_checkout.feature` - Add to cart, quantity update, out-of-stock check, remove item, valid checkout, declined payment (`FR-06`, `FR-07`, `FR-08`)
-- `features/account_management.feature` - Shipping profile updates and order history (`FR-08`, `FR-09`)
-- `features/non_functional_checks.feature` - Performance, security, availability/scalability, and WCAG 2.1 AA accessibility checks (`NFR-01` to `NFR-05`)
+---
+
+## Assignment 3: Bug Reporting & Release Notes
+- **Excel Deliverable (.xlsx):** [assignment-3/Bug_Reports_and_Release_Notes.xlsx](assignment-3/Bug_Reports_and_Release_Notes.xlsx)
+- **Scope:** Exploratory testing across three public QA practice applications (`Buggy Cars Rating`, `ParaBank`, and `TutorialsNinja OpenCart Demo`), capturing 19 verified defects (`BUG-001` to `BUG-019`) across Functional, UI/Visual, Validation, and Usability categories.
+- **Workbook Tabs:**
+  - `Release Notes & Summary` - Live formula-driven metrics (`COUNTA`, `COUNTIF`, `COUNTIFS`), charts, severity/category breakdowns, high/critical issue summary, and overall `HOLD` release verdict.
+  - `Bug Reports` - Structured defect reports (`Bug ID`, `Application`, `Module / URL`, `Defect Type`, `Title / Summary`, `Description`, `Steps to Reproduce`, `Expected Result`, `Actual Result`, `Severity`, `Priority`, `Environment`, `Status`, `Reported By`, `Reported Date`).
+  - `Exploration Coverage` - Functional test coverage matrix across navigation, forms, buttons, search, validations, layout, links, and error handling.
