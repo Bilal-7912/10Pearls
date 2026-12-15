@@ -7,14 +7,14 @@ This repository contains the complete deliverables for QA Assignments 1, 2, and 
 ---
 
 ## Assignment 1: Online Book Store - QA Requirement Analysis
-- **Word Deliverable:** [docs/Online_BookStore_Requirement_Analysis.docx](docs/Online_BookStore_Requirement_Analysis.docx)
+- **Word Deliverable:** [assignment-1/Online_BookStore_Requirement_Analysis.docx](assignment-1/Online_BookStore_Requirement_Analysis.docx)
 - **Coverage (S1-S6):** Business goal & personas (`S1`), functional requirements `FR-01` to `FR-09` (`S2`), non-functional requirements `NFR-01` to `NFR-05` (`S3`), user stories `US-01` to `US-08` (`S4`), 21 BDD Gherkin scenarios (`S5`), and Sprint 1/2 planning & Definition of Done (`S6`).
-- **BDD Feature Specifications (`features/`):** Standalone Gherkin `.feature` specifications mirroring `S5` (ready for step-definition binding once the target application is implemented):
-  - [features/authentication.feature](features/authentication.feature) (`FR-01`, `FR-02`)
-  - [features/catalog_search.feature](features/catalog_search.feature) (`FR-03`, `FR-04`, `FR-05`)
-  - [features/cart_checkout.feature](features/cart_checkout.feature) (`FR-06`, `FR-07`, `FR-08`)
-  - [features/account_management.feature](features/account_management.feature) (`FR-08`, `FR-09`)
-  - [features/non_functional_checks.feature](features/non_functional_checks.feature) (`NFR-01` to `NFR-05`)
+- **BDD Feature Specifications (`assignment-1/features/`):** Standalone Gherkin `.feature` specifications mirroring `S5` (ready for step-definition binding once the target application is implemented):
+  - [assignment-1/features/authentication.feature](assignment-1/features/authentication.feature) (`FR-01`, `FR-02`)
+  - [assignment-1/features/catalog_search.feature](assignment-1/features/catalog_search.feature) (`FR-03`, `FR-04`, `FR-05`)
+  - [assignment-1/features/cart_checkout.feature](assignment-1/features/cart_checkout.feature) (`FR-06`, `FR-07`, `FR-08`)
+  - [assignment-1/features/account_management.feature](assignment-1/features/account_management.feature) (`FR-08`, `FR-09`)
+  - [assignment-1/features/non_functional_checks.feature](assignment-1/features/non_functional_checks.feature) (`NFR-01` to `NFR-05`)
 
 ---
 
