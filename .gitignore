@@ -13,3 +13,6 @@ Thumbs.db
 .vscode/
 .idea/
 10Pearls/
+**/playwright-report/
+**/test-results/
+**/probe.mjs

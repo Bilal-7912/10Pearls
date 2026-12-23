@@ -1,0 +1,2 @@
+import { defineConfig } from '@playwright/test';
+export default defineConfig({ testDir: './tests', timeout: 90000, expect: { timeout: 15000 }, retries: 1, reporter: [['list'], ['html', { outputFolder: 'playwright-report', open: 'never' }]], use: { baseURL: 'https://www.daraz.pk', browserName: 'chromium', headless: true, locale: 'en-PK', timezoneId: 'Asia/Karachi', viewport: { width: 1440, height: 1000 }, screenshot: 'only-on-failure', trace: 'retain-on-failure' } });
