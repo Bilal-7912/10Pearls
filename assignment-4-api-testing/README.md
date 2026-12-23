@@ -52,6 +52,10 @@ newman run postman/JSONPlaceholder_API_Tests.postman_collection.json \
 
 ## Part 2: Apache JMeter Load Testing
 
+### Latest CLI Run
+
+The plan was executed with Apache JMeter 5.6.3 in non-GUI mode. It completed **250 samples** (10 threads, 5-second ramp-up, 5 loops), with **0 errors**, **308 ms average**, **102 ms minimum**, and **854 ms maximum**. The raw JTL and generated HTML dashboard are saved in `reports/`.
+
 ### Test Plan Configuration (`jmeter/JSONPlaceholder_Load_Test.jmx`)
 
 - **Protocol / Host:** `https://jsonplaceholder.typicode.com`

@@ -16,14 +16,14 @@ This workspace brings the QA deliverables together: Assignments 1–4 and 6–7.
 - Direct HTTP assertions against JSONPlaceholder passed 7/7 (GET all/single/by-user, negative GET, POST, PUT, DELETE). Latest response times and the 10-request sequential HTTP-client preview (min 348.6 ms, avg 376.2 ms, max 419.7 ms, 0% errors) are saved in [`assignment-4-api-testing/reports/direct-api-verification.json`](assignment-4-api-testing/reports/direct-api-verification.json). This is not a browser preview or JMeter result.
 - Cypress CLI verification completed: 11 tests passed, 0 failed (7 login tests, 4 product tests). Product suite includes the Bike Light add-to-cart, Remove button and cart badge count assertion.
 - Earlier SauceDemo browser checks verified login error messages, valid login, inventory content and loaded images, Backpack details, product sorting, and logout.
-- Selenium source suite covers login failures, homepage, logout, product detail, cart, and both sort orders. Its CLI suite has not been run because Java/Maven are unavailable in this environment.
-- The JMeter load plan exists but has not been executed.
+- Selenium/TestNG CLI verification completed: 11 tests, 0 failures/errors/skips (`mvn clean test`, Maven 3.9.11, Java 17).
+- JMeter 5.6.3 CLI run completed from the supplied `.jmx`: 250 samples, average 308 ms, min 102 ms, max 854 ms, 0 errors (10 threads, 5-second ramp-up, 5 loops). Generated artifacts are in [`assignment-4-api-testing/reports/`](assignment-4-api-testing/reports/).
 
 ## Run the automation suites
 
 From `assignment-6-cypress-automation/`, run `npm ci` then `npm run cy:run`. Latest run: 11 passed, 0 failed.
 
-From `assignment-7-selenium-automation/`, run `mvn clean test` with Java 17+ and Maven installed.
+From `assignment-7-selenium-automation/`, run `mvn clean test` with Java 17+ and Maven installed. Latest run: 11 passed, 0 failed.
 
 From `assignment-4-api-testing/`, import the Postman collection and environment into Postman. Run `jmeter -n -t jmeter/JSONPlaceholder_Load_Test.jmx -l results.jtl -e -o report` from that folder to generate a JMeter report (the output folder must not already exist). The folder path above is relative to the workspace root.
 
@@ -32,8 +32,8 @@ From `assignment-4-api-testing/`, import the Postman collection and environment 
 - [x] Assignments 1–4 and 6–7 are present in the consolidated workspace.
 - [x] Cypress suite completed: 11 passed, 0 failed.
 - [x] API functional checks completed directly; timings and scope are recorded above.
-- [ ] Selenium/TestNG CLI suite: pending Java 17+ and Maven availability.
-- [ ] JMeter load test/report: pending JMeter availability.
+- [x] Selenium/TestNG CLI suite: 11 passed, 0 failed/errors/skipped.
+- [x] JMeter CLI load test and HTML report generated; 250 samples, 0 errors.
 - [ ] Assignment 5: no source materials were supplied.
 - [ ] Push/upload to GitHub: intentionally left to the owner; no remote URL was changed.
 
