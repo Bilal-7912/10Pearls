@@ -1,0 +1,44 @@
+# QA Automation Workspace
+
+This workspace brings the QA deliverables together: Assignments 1–4 and 6–7. Assignment 5 was not supplied.
+
+| Folder | Scope | Contents |
+|---|---|---|
+| [`assignment-1/`](assignment-1/) | Assignment 1 | Requirements analysis and BDD feature specifications. |
+| [`assignment-2/`](assignment-2/) | Assignment 2 | Test plan, test cases, and execution report. |
+| [`assignment-3/`](assignment-3/) | Assignment 3 | Bug reports and release notes workbook. |
+| [`assignment-4-api-testing/`](assignment-4-api-testing/) | Assignment 4 | JSONPlaceholder Postman collection/environment and JMeter `.jmx` plan. |
+| [`assignment-6-cypress-automation/`](assignment-6-cypress-automation/) | Assignment 6 | SauceDemo Cypress POM tests, fixtures, and custom commands. |
+| [`assignment-7-selenium-automation/`](assignment-7-selenium-automation/) | Assignment 7 | SauceDemo Selenium WebDriver, TestNG, Maven, and POM tests. |
+
+## Verification status
+
+- Direct HTTP assertions against JSONPlaceholder passed 7/7 (GET all/single/by-user, negative GET, POST, PUT, DELETE). Latest response times and the 10-request sequential HTTP-client preview (min 348.6 ms, avg 376.2 ms, max 419.7 ms, 0% errors) are saved in [`assignment-4-api-testing/reports/direct-api-verification.json`](assignment-4-api-testing/reports/direct-api-verification.json). This is not a browser preview or JMeter result.
+- Cypress CLI verification completed: 11 tests passed, 0 failed (7 login tests, 4 product tests). Product suite includes the Bike Light add-to-cart, Remove button and cart badge count assertion.
+- Earlier SauceDemo browser checks verified login error messages, valid login, inventory content and loaded images, Backpack details, product sorting, and logout.
+- Selenium source suite covers login failures, homepage, logout, product detail, cart, and both sort orders. Its CLI suite has not been run because Java/Maven are unavailable in this environment.
+- The JMeter load plan exists but has not been executed.
+
+## Run the automation suites
+
+From `assignment-6-cypress-automation/`, run `npm ci` then `npm run cy:run`. Latest run: 11 passed, 0 failed.
+
+From `assignment-7-selenium-automation/`, run `mvn clean test` with Java 17+ and Maven installed.
+
+From `assignment-4-api-testing/`, import the Postman collection and environment into Postman. Run `jmeter -n -t jmeter/JSONPlaceholder_Load_Test.jmx -l results.jtl -e -o report` from that folder to generate a JMeter report (the output folder must not already exist). The folder path above is relative to the workspace root.
+
+## Submission checklist
+
+- [x] Assignments 1–4 and 6–7 are present in the consolidated workspace.
+- [x] Cypress suite completed: 11 passed, 0 failed.
+- [x] API functional checks completed directly; timings and scope are recorded above.
+- [ ] Selenium/TestNG CLI suite: pending Java 17+ and Maven availability.
+- [ ] JMeter load test/report: pending JMeter availability.
+- [ ] Assignment 5: no source materials were supplied.
+- [ ] Push/upload to GitHub: intentionally left to the owner; no remote URL was changed.
+
+Assignments 1–3 were copied from the user-provided [10Pearls repository](https://github.com/Bilal-7912/10Pearls), commit `81f240a`. Their original portfolio README is retained as [`10Pearls-README-source.md`](10Pearls-README-source.md). The parent workspace is a consolidated folder and is not initialized as a Git repository. Reports describe the most recent verified session above; update this section after running the CLI suites and JMeter plan.
+
+## Credential hygiene
+
+A GitHub personal access token was included in the chat message used to request this clone. It was not used or written to this workspace. Revoke that token in GitHub settings and create a replacement only if needed; use a credential manager or Git credential helper rather than putting tokens in URLs or shell history.

@@ -1,0 +1,15 @@
+node_modules/
+**/node_modules/
+**/target/
+**/test-output/
+**/cypress/screenshots/
+**/cypress/videos/
+**/cypress/downloads/
+**/*.jtl
+**/jmeter/reports/html-report/
+**/*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+10Pearls/

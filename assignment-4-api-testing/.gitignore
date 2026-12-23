@@ -1,0 +1,10 @@
+# JMeter generated output logs
+*.jtl
+*.log
+jmeter/reports/html-report/
+
+# OS / IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

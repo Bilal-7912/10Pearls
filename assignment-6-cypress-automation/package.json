@@ -1,0 +1,24 @@
+{
+  "name": "saucedemo-cypress-automation",
+  "version": "1.0.0",
+  "description": "Assignment No. 6 - End-to-end UI test automation for SauceDemo using Cypress with Page Object Model (POM) and custom commands.",
+  "scripts": {
+    "cy:open": "cypress open",
+    "cy:run": "cypress run",
+    "cy:run:chrome": "cypress run --browser chrome",
+    "cy:run:headed": "cypress run --headed --browser chrome",
+    "cy:run:login": "cypress run --spec cypress/e2e/login.cy.js",
+    "cy:run:products": "cypress run --spec cypress/e2e/products.cy.js"
+  },
+  "devDependencies": {
+    "cypress": "^13.17.0"
+  },
+  "keywords": [
+    "cypress",
+    "saucedemo",
+    "automation",
+    "pom",
+    "e2e"
+  ],
+  "license": "ISC"
+}

@@ -1,0 +1,85 @@
+{
+  "label": "Assignment 4 direct HTTP assertions",
+  "cases": [
+    {
+      "test": "GET All Posts",
+      "method": "GET",
+      "path": "/posts",
+      "status": 200,
+      "expected": 200,
+      "ms": 461.1,
+      "content_type": "application/json; charset=utf-8",
+      "pass": true
+    },
+    {
+      "test": "GET Single Post",
+      "method": "GET",
+      "path": "/posts/1",
+      "status": 200,
+      "expected": 200,
+      "ms": 360.3,
+      "content_type": "application/json; charset=utf-8",
+      "pass": true
+    },
+    {
+      "test": "GET Posts by User ID",
+      "method": "GET",
+      "path": "/posts?userId=1",
+      "status": 200,
+      "expected": 200,
+      "ms": 649.8,
+      "content_type": "application/json; charset=utf-8",
+      "pass": true
+    },
+    {
+      "test": "GET Nonexistent Post",
+      "method": "GET",
+      "path": "/posts/9999",
+      "status": 404,
+      "expected": 404,
+      "ms": 371.3,
+      "content_type": "application/json; charset=utf-8",
+      "pass": true
+    },
+    {
+      "test": "POST Create",
+      "method": "POST",
+      "path": "/posts",
+      "status": 201,
+      "expected": 201,
+      "ms": 1272.7,
+      "content_type": "application/json; charset=utf-8",
+      "pass": true
+    },
+    {
+      "test": "PUT Update",
+      "method": "PUT",
+      "path": "/posts/1",
+      "status": 200,
+      "expected": 200,
+      "ms": 1209.7,
+      "content_type": "application/json; charset=utf-8",
+      "pass": true
+    },
+    {
+      "test": "DELETE Post",
+      "method": "DELETE",
+      "path": "/posts/1",
+      "status": 200,
+      "expected": 200,
+      "ms": 1244.2,
+      "content_type": "application/json; charset=utf-8",
+      "pass": true
+    }
+  ],
+  "passed": 7,
+  "failed": 0,
+  "preview": {
+    "method": "sequential Python HTTP client; not browser and not JMeter",
+    "calls": 10,
+    "min_ms": 348.6,
+    "avg_ms": 376.2,
+    "max_ms": 419.7,
+    "error_percent": 0
+  }
+}
