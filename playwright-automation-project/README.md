@@ -1,4 +1,4 @@
-# Assignment 8 — Daraz Playwright UI Automation
+# Playwright Automation Project
 
 Playwright end-to-end automation for Daraz Pakistan using Node.js and a Page Object Model. The test covers homepage loading, an electronics search, brand and PKR price filters, product result counting, a product detail page, and the selected product's free-shipping indicator when offered.
 
