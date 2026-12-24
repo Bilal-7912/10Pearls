@@ -5,12 +5,12 @@ This workspace brings the QA deliverables together: Assignments 1–4 and 6–8.
 | Folder | Scope | Contents |
 |---|---|---|
 | [`assignment-1-requirement-analysis/`](assignment-1-requirement-analysis/) | Assignment 1 | Requirements analysis and BDD feature specifications. |
-| [`assignment-2-test-planning/`](assignment-2-test-planning/) | Assignment 2 | Test plan, test cases, and execution report. |
+| [`assignment-2-test-plan-and-test-cases/`](assignment-2-test-plan-and-test-cases/) | Assignment 2 | Test plan, test cases, and execution report. |
 | [`assignment-3-bug-reporting/`](assignment-3-bug-reporting/) | Assignment 3 | Bug reports and release notes workbook. |
 | [`assignment-4-api-testing/`](assignment-4-api-testing/) | Assignment 4 | JSONPlaceholder Postman collection/environment and JMeter `.jmx` plan. |
 | [`assignment-6-cypress-automation/`](assignment-6-cypress-automation/) | Assignment 6 | SauceDemo Cypress POM tests, fixtures, and custom commands. |
 | [`assignment-7-selenium-automation/`](assignment-7-selenium-automation/) | Assignment 7 | SauceDemo Selenium WebDriver, TestNG, Maven, and POM tests. |
-| [`assignment-8-daraz-playwright/`](assignment-8-daraz-playwright/) | Assignment 8 | Daraz Pakistan Playwright POM test for search, brand/price filters, product result and detail, and free shipping. |
+| [`assignment-8-playwright-automation/`](assignment-8-playwright-automation/) | Assignment 8 | Daraz Pakistan Playwright POM test for search, brand/price filters, product result and detail, and free shipping. |
 
 ## Verification status
 
@@ -27,7 +27,7 @@ From `assignment-6-cypress-automation/`, run `npm ci` then `npm run cy:run`. Lat
 
 From `assignment-7-selenium-automation/`, run `mvn clean test` with Java 17+ and Maven installed. Latest run: 11 passed, 0 failed.
 
-From `assignment-8-daraz-playwright/`, run `npm ci`, `npx playwright install chromium`, then `npm test`.
+From `assignment-8-playwright-automation/`, run `npm ci`, `npx playwright install chromium`, then `npm test`.
 
 From `assignment-4-api-testing/`, import the Postman collection and environment into Postman. Run `jmeter -n -t jmeter/JSONPlaceholder_Load_Test.jmx -l results.jtl -e -o report` from that folder to generate a JMeter report (the output folder must not already exist). The folder path above is relative to the workspace root.
 
