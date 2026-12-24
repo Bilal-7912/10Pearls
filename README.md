@@ -40,7 +40,7 @@ From `assignment-4-api-testing/`, import the Postman collection and environment 
 - [x] JMeter CLI load test and HTML report generated; 250 samples, 0 errors.
 - [x] Daraz Playwright project and live end-to-end test completed: 1 passed.
 - [ ] Assignment 5: no source materials were supplied.
-- [ ] Push the consolidated workspace and verify the GitHub branch is current.
+- [x] Consolidated workspace pushed to the GitHub `main` branch.
 
 Assignments 1–3 were copied from the user-provided [10Pearls repository](https://github.com/Bilal-7912/10Pearls), commit `81f240a`. Their original portfolio README is retained as [`10Pearls-README-source.md`](10Pearls-README-source.md). This consolidated workspace is tracked on the existing `master` branch; its configured remote URL has been retained. Reports describe the most recent verified session above; update this section after running the CLI suites and JMeter plan.
 
